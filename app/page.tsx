@@ -86,7 +86,7 @@ const PLAN_MOVIE_OPTIONS: OptionItem[] = [
 const AFTER_OPTIONS: OptionItem[] = [
   {
     id: "dessert",
-    label: "Ir por postre o café (y robarnos un pedazo) 🍰",
+    label: "Descubrir si el postre eras tú o el que pedimos 😏",
   },
   {
     id: "walk",
@@ -98,7 +98,7 @@ const AFTER_OPTIONS: OptionItem[] = [
   },
   {
     id: "talk-more",
-    label: "Despedirnos, pero quedarnos hablando una hora más 😏",
+    label: "Ir a ver Netflix... 🔥",
   },
   {
     id: "rematch",
