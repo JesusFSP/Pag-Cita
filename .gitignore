@@ -1,3 +1,32 @@
+# Dependencias
 node_modules/
-.next
+
+# Next.js
+.next/
+out/
+
+# Vercel
+.vercel/
+
+# Variables de entorno
+.env*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# Archivos del sistema y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/settings.json
+
+# Archivo HTML legado no utilizado por la aplicacion Next.js
 public/cita_nerd_gatos.html
